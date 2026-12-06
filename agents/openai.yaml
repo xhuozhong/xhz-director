@@ -1,0 +1,13 @@
+interface:
+  display_name: 小火種 AI 导演
+  short_description: 一句话做分镜、写视频提示词、查穿帮或只改一镜，支持续做和积分估算。
+  default_prompt: 用 $xhz-director 根据我的创意或素材先做一版分镜，标明时长和切点，先不生成视频。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
